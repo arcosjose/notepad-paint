@@ -1,0 +1,12 @@
+*.class
+/bin/
+/build/
+/dist/
+/nbproject/private/
+/nbproject/project.factory.properties
+/nbproject/genfiles.properties
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+Desktop.ini
